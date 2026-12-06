@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Yan Zhang</title>
+  <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light dark">
+
+
+
+
+<meta name="author" content="Yan Zhang">
+<meta name="description" content="A daily five-letter word puzzle with an archive.">
+<meta name="keywords" content="">
+
+
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Daily Five">
+  <meta name="twitter:description" content="A daily five-letter word puzzle with an archive.">
+
+<meta property="og:url" content="https://yaz62.github.io/word-game/">
+  <meta property="og:site_name" content="Yan Zhang">
+  <meta property="og:title" content="Daily Five">
+  <meta property="og:description" content="A daily five-letter word puzzle with an archive.">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="article">
+
+
+
+
+<link rel="canonical" href="https://yaz62.github.io/word-game/">
+
+
+<link rel="preload" href="/fonts/fa-brands-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-regular-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/fa-solid-900.woff2" as="font" type="font/woff2" crossorigin>
+
+
+  
+  
+  <link rel="stylesheet" href="/css/coder.min.6445a802b9389c9660e1b07b724dcf5718b1065ed2d71b4eeaf981cc7cc5fc46.css" integrity="sha256-ZEWoArk4nJZg4bB7ck3PVxixBl7S1xtO6vmBzHzF/EY=" crossorigin="anonymous" media="screen" />
+
+
+
+
+
+
+
+
+ 
+  
+    
+  
+
+
+
+
+
+<link rel="icon" type="image/svg+xml" href="/images/favicon.svg" sizes="any">
+<link rel="icon" type="image/png" href="/images/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="/images/favicon-16x16.png" sizes="16x16">
+
+<link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+
+<link rel="manifest" href="/site.webmanifest">
+<link rel="mask-icon" href="/images/safari-pinned-tab.svg" color="#5bbad5">
+
+
+
+
+
+
+
+
+
+
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']]
+  },
+  svg: {
+    fontCache: 'global'
+  }
+};
+</script>
+<script async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons/css/academicons.min.css">
+
+
+<script>
+  window.MathJax = {
+    tex: {
+      inlineMath: [['$', '$'], ['\\(', '\\)']],
+      displayMath: [['$$', '$$'], ['\\[', '\\]']],
+      macros: {
+        dfrac: ["\\frac{\\mathrm d #1}{\\mathrm d #2}", 2],
+        pfrac: ["\\frac{\\partial #1}{\\partial #2}", 2],
+        ddf: ["\\frac{\\mathrm d^2 #1}{\\mathrm d #2^2}", 2], 
+        blue: ["\\textcolor{blue}{#1}", 1],
+        red: ["\\textcolor{red}{#1}", 1],
+      }
+    }
+  };
+</script>
+
+
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+
+
+
+<body class="preload-transitions colorscheme-light">
+  
+<div class="float-container">
+    <a id="dark-mode-toggle" class="colorscheme-toggle">
+        <i class="fa-solid fa-adjust fa-fw" aria-hidden="true"></i>
+    </a>
+</div>
+
+
+  <main class="wrapper">
+    <nav class="navigation">
+  <section class="container">
+    
+    <a class="navigation-title" href="https://yaz62.github.io/">
+      Yan Zhang
+    </a>
+    
+    
+      <input type="checkbox" id="menu-toggle" />
+      <label class="menu-button float-right" for="menu-toggle">
+        <i class="fa-solid fa-bars fa-fw" aria-hidden="true"></i>
+      </label>
+      <ul class="navigation-list">
+        
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/posts/">Blog</a>
+            </li>
+          
+            <li class="navigation-item">
+              <a class="navigation-link " href="/word-game/">Daily Five</a>
+            </li>
+          
+        
+        
+      </ul>
+    
+  </section>
+</nav>
+
+
+    <div class="content">
+      
+
+
+<link rel="stylesheet" href="/dailyfive/game.min.e75729e92f227cd02786f4a58d71a024943407123a94bb24b1fed5558ec021dd.css" integrity="sha256-51cp6S8ifNAnhvSljXGgJJQ0BxI6lLsksf7VVY7AId0=">
+<section class="daily-five container" data-game data-dictionary="/dailyfive/guesses.txt">
+  <header class="df-header">
+    <div>
+      <h1>Daily Five</h1>
+      <p id="df-puzzle"></p>
+    </div>
+    <form id="df-archive">
+      <label for="df-date">Puzzle archive</label>
+      <div class="df-controls">
+        <input type="date" id="df-date" required>
+        <button type="submit">Open</button>
+      </div>
+    </form>
+  </header>
+  <div class="df-card">
+    <p class="df-rules">Find the five-letter word in six guesses.</p>
+    <ul class="df-legend" aria-label="Feedback key">
+      <li><span class="df-mark exact" aria-hidden="true">✓</span> In place</li>
+      <li><span class="df-mark present" aria-hidden="true">↻</span> Elsewhere</li>
+      <li><span class="df-mark absent" aria-hidden="true">−</span> Absent</li>
+    </ul>
+    <form id="df-guess" autocomplete="off">
+      <label for="df-word">Your guess</label>
+      <div class="df-controls">
+        <input type="text" id="df-word" maxlength="5" spellcheck="false" autocapitalize="none" autocomplete="off" inputmode="text" enterkeyhint="go" disabled>
+        <button type="submit" id="df-submit" disabled>Guess</button>
+      </div>
+    </form>
+    <p id="df-status" role="status"></p>
+    <ol id="df-history" aria-label="Your guesses"></ol>
+    <button type="button" id="df-share" hidden>Share result</button>
+    <textarea id="df-share-text" aria-label="Spoiler-free share text" rows="8" readonly hidden></textarea>
+    <noscript>Enable JavaScript to play Daily Five.</noscript>
+  </div>
+</section>
+<script src="/dailyfive/game.min.1e871c288bb969fb192824cc87b3da7eba7e0c3c5ac44aabd0eb8feb213c4ced.js" integrity="sha256-HoccKIu5afsZKCTMh7Pafrp&#43;DDxaxEqr0OuP6yE8TO0=" defer></script>
+
+    </div>
+
+    <footer class="footer">
+  <section class="container">
+    ©
+    
+    2026
+     Yan Zhang 
+    ·
+    
+    Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> & <a href="https://github.com/luizdepra/hugo-coder/" target="_blank" rel="noopener">Coder</a>.
+    
+  </section>
+</footer>
+
+  </main>
+
+  
+
+  
+  
+  <script src="/js/coder.min.6ae284be93d2d19dad1f02b0039508d9aab3180a12a06dcc71b0b0ef7825a317.js" integrity="sha256-auKEvpPS0Z2tHwKwA5UI2aqzGAoSoG3McbCw73gloxc="></script>
+  
+
+  
+
+  
+
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+
+  
+</body>
+</html>
