@@ -1,34 +1,14 @@
-<!doctype html><html lang=en><head><title>Yan Zhang</title><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=color-scheme content="light dark"><meta name=author content="Yan Zhang"><meta name=description content="Play today's five-letter word puzzle or start an unlimited practice round."><meta name=keywords content><meta name=twitter:card content="summary"><meta name=twitter:title content="Daily Five"><meta name=twitter:description content="Play today's five-letter word puzzle or start an unlimited practice round."><meta property="og:url" content="https://yaz62.github.io/word-game/"><meta property="og:site_name" content="Yan Zhang"><meta property="og:title" content="Daily Five"><meta property="og:description" content="Play today's five-letter word puzzle or start an unlimited practice round."><meta property="og:locale" content="en_us"><meta property="og:type" content="article"><meta property="article:modified_time" content="2026-12-07T20:18:29-08:00"><link rel=canonical href=https://yaz62.github.io/word-game/><link rel=preload href=/fonts/fa-brands-400.woff2 as=font type=font/woff2 crossorigin><link rel=preload href=/fonts/fa-regular-400.woff2 as=font type=font/woff2 crossorigin><link rel=preload href=/fonts/fa-solid-900.woff2 as=font type=font/woff2 crossorigin><link rel=stylesheet href=/css/coder.min.6445a802b9389c9660e1b07b724dcf5718b1065ed2d71b4eeaf981cc7cc5fc46.css integrity="sha256-ZEWoArk4nJZg4bB7ck3PVxixBl7S1xtO6vmBzHzF/EY=" crossorigin=anonymous media=screen><link rel=stylesheet href=/css/custom.min.e4604e665cf090b495be25726aeae56b952fcb685559f3ebaeacceb33fa204b2.css integrity="sha256-5GBOZlzwkLSVviVyaurla5Uvy2hVWfPrrqzOsz+iBLI=" crossorigin=anonymous media=screen><link rel=icon type=image/svg+xml href=/images/favicon.svg sizes=any><link rel=icon type=image/png href=/images/favicon-32x32.png sizes=32x32><link rel=icon type=image/png href=/images/favicon-16x16.png sizes=16x16><link rel=apple-touch-icon href=/images/apple-touch-icon.png><link rel=apple-touch-icon sizes=180x180 href=/images/apple-touch-icon.png><link rel=manifest href=/site.webmanifest><link rel=mask-icon href=/images/safari-pinned-tab.svg color=#5bbad5><script>window.MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]],displayMath:[["$$","$$"],["\\[","\\]"]]},svg:{fontCache:"global"}}</script><script async src=https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js></script><link rel=stylesheet href=https://cdn.jsdelivr.net/npm/academicons/css/academicons.min.css><script>window.MathJax={tex:{inlineMath:[["$","$"],["\\(","\\)"]],displayMath:[["$$","$$"],["\\[","\\]"]],macros:{dfrac:["\\frac{\\mathrm d #1}{\\mathrm d #2}",2],pfrac:["\\frac{\\partial #1}{\\partial #2}",2],ddf:["\\frac{\\mathrm d^2 #1}{\\mathrm d #2^2}",2],blue:["\\textcolor{blue}{#1}",1],red:["\\textcolor{red}{#1}",1]}}}</script><script defer src=https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js></script></head><body class="preload-transitions colorscheme-light"><div class=float-container><a id=dark-mode-toggle class=colorscheme-toggle><i class="fa-solid fa-adjust fa-fw" aria-hidden=true></i></a></div><main class=wrapper><nav class=navigation><section class=container><a class=navigation-title href=https://yaz62.github.io/>Yan Zhang
-</a><input type=checkbox id=menu-toggle>
-<label class="menu-button float-right" for=menu-toggle><i class="fa-solid fa-bars fa-fw" aria-hidden=true></i></label><ul class=navigation-list><li class=navigation-item><a class=navigation-link href=/posts/>Blog</a></li><li class=navigation-item><a class=navigation-link href=/word-game/>Daily Five</a></li></ul></section></nav><div class=content><link rel=stylesheet href=/dailyfive/game.min.fee79e29b094a5b4cc0a9217726df900b18cdb95268e8d3379870d9d3c7b0d61.css integrity="sha256-/ueeKbCUpbTMCpIXcm35ALGM25Umjo0zeYcNnTx7DWE="><section class="daily-five container" data-game data-dictionary=/dailyfive/guesses.txt data-daily-answer=/mysite/wordle-answer/today.json><header class=df-header><div><h1>Daily Five</h1><p id=df-puzzle></p></div><div class="df-controls df-modes" role=group aria-label="Game mode"><button id=df-daily type=button aria-pressed=true>Daily</button>
-<button id=df-practice type=button aria-pressed=false>Unlimited practice</button></div></header><div id=df-practice-controls class=df-practice-controls hidden><button id=df-new-practice type=button>New practice puzzle</button><form id=df-archive><label for=df-date>Original puzzle archive</label><div class=df-controls><input type=date id=df-date required>
-<button type=submit>Open</button></div></form></div><div class=df-card><p class=df-rules>Find the five-letter word in six guesses.</p><ul class=df-legend aria-label="Feedback key"><li><span class="df-swatch exact" aria-hidden=true></span> In place</li><li><span class="df-swatch present" aria-hidden=true></span> Elsewhere</li><li><span class="df-swatch absent" aria-hidden=true></span> Absent</li></ul><form id=df-guess autocomplete=off><div class=df-board><ol id=df-history aria-label="Your guesses"></ol><div id=df-entry class=df-entry><div id=df-current class=df-row aria-hidden=true><span class=df-tile></span><span class=df-tile></span><span class=df-tile></span><span class=df-tile></span><span class=df-tile></span></div><input type=text id=df-word aria-label="Your guess" aria-describedby=df-status spellcheck=false autocapitalize=none autocomplete=off inputmode=none enterkeyhint=go disabled></div><div id=df-remaining aria-hidden=true></div></div><fieldset id=df-keyboard aria-label="On-screen keyboard" disabled><div class=df-keyboard-row><button class=df-key type=button data-key=q>Q</button>
-<button class=df-key type=button data-key=w>W</button>
-<button class=df-key type=button data-key=e>E</button>
-<button class=df-key type=button data-key=r>R</button>
-<button class=df-key type=button data-key=t>T</button>
-<button class=df-key type=button data-key=y>Y</button>
-<button class=df-key type=button data-key=u>U</button>
-<button class=df-key type=button data-key=i>I</button>
-<button class=df-key type=button data-key=o>O</button>
-<button class=df-key type=button data-key=p>P</button></div><div class=df-keyboard-row><button class=df-key type=button data-key=a>A</button>
-<button class=df-key type=button data-key=s>S</button>
-<button class=df-key type=button data-key=d>D</button>
-<button class=df-key type=button data-key=f>F</button>
-<button class=df-key type=button data-key=g>G</button>
-<button class=df-key type=button data-key=h>H</button>
-<button class=df-key type=button data-key=j>J</button>
-<button class=df-key type=button data-key=k>K</button>
-<button class=df-key type=button data-key=l>L</button></div><div class=df-keyboard-row><button class="df-key df-key-action" type=submit>Enter</button>
-<button class=df-key type=button data-key=z>Z</button>
-<button class=df-key type=button data-key=x>X</button>
-<button class=df-key type=button data-key=c>C</button>
-<button class=df-key type=button data-key=v>V</button>
-<button class=df-key type=button data-key=b>B</button>
-<button class=df-key type=button data-key=n>N</button>
-<button class=df-key type=button data-key=m>M</button>
-<button class="df-key df-key-action" type=button data-key=backspace aria-label=Backspace>⌫</button></div></fieldset></form><p id=df-status role=status></p><button id=df-daily-retry type=button hidden>Retry daily puzzle</button><div id=df-result hidden><button type=button id=df-share>Share result</button><p id=df-share-status role=status></p><textarea id=df-share-text aria-label="Spoiler-free result to copy" rows=3 readonly hidden></textarea></div><noscript>Enable JavaScript to play Daily Five.</noscript></div></section><script src=/dailyfive/game.min.49b08ea7504d0419c70ca8365175405de4c8f9415cdba0584fb17e15658da134.js integrity="sha256-SbCOp1BNBBnHDKg2UXVAXeTI+UFc26BYT7F+FWWNoTQ=" defer></script></div><footer class=footer><section class=container>©
-2026
-Yan Zhang
-·
-Powered by <a href=https://gohugo.io/ target=_blank rel=noopener>Hugo</a> & <a href=https://github.com/luizdepra/hugo-coder/ target=_blank rel=noopener>Coder</a>.</section></footer></main><script src=/js/coder.min.6ae284be93d2d19dad1f02b0039508d9aab3180a12a06dcc71b0b0ef7825a317.js integrity="sha256-auKEvpPS0Z2tHwKwA5UI2aqzGAoSoG3McbCw73gloxc="></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Five</title>
+  <link rel="canonical" href="https://yaz62.github.io/mysite/word-game/">
+  <script>location.replace("/mysite/word-game/" + location.search + location.hash);</script>
+  <noscript><meta http-equiv="refresh" content="0;url=/mysite/word-game/"></noscript>
+</head>
+<body>
+  <p><a href="/mysite/word-game/">Open Daily Five</a></p>
+</body>
+</html>
